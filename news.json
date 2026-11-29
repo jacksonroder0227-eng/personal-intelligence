@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:10:25.732144+00:00",
+  "updated": "2026-11-29T22:29:38.149888+00:00",
   "world": [
     {
       "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
@@ -17,14 +17,24 @@
       "published": "Sun, 29 Nov 2026 02:17:31 GMT"
     },
     {
-      "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+      "title": "Switzerland votes to ease strict arms export rules",
       "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 29 Nov 2026 14:09:46 GMT"
     },
     {
-      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-      "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 02:00:28 GMT"
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 17:36:28 GMT"
+    },
+    {
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 21:00:57 GMT"
+    },
+    {
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 21:25:49 GMT"
     },
     {
       "title": "The Beach Boys co-founder Mike Love dies aged 85",
@@ -32,24 +42,14 @@
       "published": "Sun, 29 Nov 2026 10:50:34 GMT"
     },
     {
+      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 02:00:28 GMT"
+    },
+    {
       "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
       "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 29 Nov 2026 05:44:25 GMT"
-    },
-    {
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 28 Nov 2026 16:53:20 GMT"
-    },
-    {
-      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 28 Nov 2026 19:54:16 GMT"
-    },
-    {
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 02:28:05 GMT"
     }
   ],
   "finance": [
@@ -57,6 +57,11 @@
       "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
       "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 29 Nov 2026 08:54:20 GMT"
+    },
+    {
+      "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 01:12:28 GMT"
     },
     {
       "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
@@ -74,14 +79,14 @@
       "published": "Thu, 26 Nov 2026 23:17:12 GMT"
     },
     {
-      "title": "Asia made a big AI bet on Nvidia. What happens now?",
-      "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 26 Nov 2026 23:08:12 GMT"
-    },
-    {
       "title": "Why is there a shortage of 'wizard' elevator mechanics?",
       "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 27 Nov 2026 00:02:19 GMT"
+    },
+    {
+      "title": "Asia made a big AI bet on Nvidia. What happens now?",
+      "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 26 Nov 2026 23:08:12 GMT"
     },
     {
       "title": "Why solo dining is a rising self-care trend",
@@ -97,11 +102,6 @@
       "title": "Millions of people to see average monthly mortgage payments rise by \u00a3100",
       "link": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 26 Nov 2026 14:00:20 GMT"
-    },
-    {
-      "title": "New boss appointed to lead Travelodge",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 26 Nov 2026 12:03:49 GMT"
     }
   ],
   "markets": []
