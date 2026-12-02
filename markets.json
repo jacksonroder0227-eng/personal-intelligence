@@ -1,59 +1,59 @@
 {
-  "updated": "2026-12-01T09:20:37.286409+00:00",
+  "updated": "2026-12-02T07:08:52.166672+00:00",
   "indices": {
     "sp500": {
-      "value": 7344.73,
-      "previousClose": 6910.39,
-      "change": 434.33999999999924,
-      "changePercent": 6.28531819477626
+      "value": 7404.2,
+      "previousClose": 7237.17,
+      "change": 167.02999999999975,
+      "changePercent": 2.3079463381404577
     },
     "nasdaq": {
-      "value": 24479.207,
-      "previousClose": 22617.73,
-      "change": 1861.476999999999,
-      "changePercent": 8.230167218372484
+      "value": 24800.047,
+      "previousClose": 24089.56,
+      "change": 710.4869999999974,
+      "changePercent": 2.94935648471785
     },
     "dow": {
-      "value": 50823.73,
-      "previousClose": 48147.33,
-      "change": 2676.4000000000015,
-      "changePercent": 5.558771379430596
+      "value": 50935.33,
+      "previousClose": 49595.31,
+      "change": 1340.020000000004,
+      "changePercent": 2.7019087087065374
     },
     "russell2000": {
-      "value": 2751.259,
-      "previousClose": 2581.79,
-      "change": 169.46900000000005,
-      "changePercent": 6.564011790269545
+      "value": 2766.056,
+      "previousClose": 2669.66,
+      "change": 96.39600000000019,
+      "changePercent": 3.610796880501644
     }
   },
   "rates": {
     "treasury10y": {
-      "value": 4.923,
-      "previousClose": 4.918,
-      "change": 0.004999999999999893,
-      "changePercent": 0.10166734444896082
+      "value": 5.054,
+      "previousClose": 4.904,
+      "change": 0.15000000000000036,
+      "changePercent": 3.0587275693311655
     }
   },
   "commodities": {
     "oil": {
-      "value": 83.13,
+      "value": 87.26,
       "previousClose": 83.68,
-      "change": -0.5500000000000114,
-      "changePercent": -0.6572657743785986
+      "change": 3.5799999999999983,
+      "changePercent": 4.278202676864242
     },
     "gold": {
-      "value": 3681.3,
+      "value": 3633.9,
       "previousClose": 3535.8,
-      "change": 145.5,
-      "changePercent": 4.1150517563210585
+      "change": 98.09999999999991,
+      "changePercent": 2.77447819446801
     }
   },
   "volatility": {
     "vix": {
-      "value": 21.27,
+      "value": 19.26,
       "previousClose": 28.29,
-      "change": -7.02,
-      "changePercent": -24.81442205726405
+      "change": -9.029999999999998,
+      "changePercent": -31.919406150583235
     }
   }
 }
