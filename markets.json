@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T04:37:38.846076+00:00",
+  "updated": "2026-12-07T06:41:55.038019+00:00",
   "indices": {
     "sp500": {
       "value": 7297.07,
@@ -14,10 +14,10 @@
       "changePercent": 0.23738577260199686
     },
     "dow": {
-      "value": 50760.8,
+      "value": 50760.79,
       "previousClose": 50774.94,
-      "change": -14.139999999999418,
-      "changePercent": -0.027848383474208767
+      "change": -14.150000000001455,
+      "changePercent": -0.027868078229145037
     },
     "russell2000": {
       "value": 2772.905,
@@ -36,16 +36,16 @@
   },
   "commodities": {
     "oil": {
-      "value": 83.15,
-      "previousClose": 82.4,
-      "change": 0.75,
-      "changePercent": 0.9101941747572815
+      "value": 84.23,
+      "previousClose": 86.99,
+      "change": -2.759999999999991,
+      "changePercent": -3.1727784802850802
     },
     "gold": {
-      "value": 3783.3,
-      "previousClose": 3665.8,
-      "change": 117.5,
-      "changePercent": 3.2053030716351136
+      "value": 3792.4,
+      "previousClose": 3679.5,
+      "change": 112.90000000000009,
+      "changePercent": 3.0683516782171516
     }
   },
   "volatility": {
