@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-07T20:33:12.126874+00:00",
+  "updated": "2026-12-08T06:59:30.541273+00:00",
   "indices": {
     "sp500": {
-      "value": 7210.93,
+      "value": 7222.54,
       "previousClose": 7344.73,
-      "change": -133.79999999999927,
-      "changePercent": -1.8217143448431634
+      "change": -122.1899999999996,
+      "changePercent": -1.6636418220955653
     },
     "nasdaq": {
-      "value": 23782.412,
+      "value": 23826.035,
       "previousClose": 24479.21,
-      "change": -696.7979999999989,
-      "changePercent": -2.8464889185557825
+      "change": -653.1749999999993,
+      "changePercent": -2.668284638270595
     },
     "dow": {
-      "value": 50385.89,
+      "value": 50420.61,
       "previousClose": 50823.73,
-      "change": -437.8400000000038,
-      "changePercent": -0.8614873406576096
+      "change": -403.1200000000026,
+      "changePercent": -0.7931727954638564
     },
     "russell2000": {
-      "value": 2725.3027,
+      "value": 2725.256,
       "previousClose": 2751.26,
-      "change": -25.957300000000032,
-      "changePercent": -0.9434695375936855
+      "change": -26.00400000000036,
+      "changePercent": -0.9451669416921832
     }
   },
   "rates": {
@@ -36,24 +36,24 @@
   },
   "commodities": {
     "oil": {
-      "value": 81.39,
-      "previousClose": 86.99,
-      "change": -5.599999999999994,
-      "changePercent": -6.437521554201626
+      "value": 81.25,
+      "previousClose": 84.36,
+      "change": -3.1099999999999994,
+      "changePercent": -3.6865813181602647
     },
     "gold": {
-      "value": 3798.9,
-      "previousClose": 3679.5,
-      "change": 119.40000000000009,
-      "changePercent": 3.2450061149612743
+      "value": 3809.2,
+      "previousClose": 3770.9,
+      "change": 38.29999999999973,
+      "changePercent": 1.0156726510912442
     }
   },
   "volatility": {
     "vix": {
-      "value": 23.55,
+      "value": 23.26,
       "previousClose": 19.26,
-      "change": 4.289999999999999,
-      "changePercent": 22.27414330218068
+      "change": 4.0,
+      "changePercent": 20.768431983385252
     }
   }
 }
