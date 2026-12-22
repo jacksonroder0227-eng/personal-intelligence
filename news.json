@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-21T21:27:52.497069+00:00",
+  "updated": "2026-12-22T03:01:51.735668+00:00",
   "world": [
+    {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 01:35:15 GMT"
+    },
     {
       "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
       "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 21 Dec 2026 18:35:49 GMT"
-    },
-    {
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 15:54:41 GMT"
     },
     {
       "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
@@ -17,14 +17,14 @@
       "published": "Mon, 21 Dec 2026 17:59:27 GMT"
     },
     {
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 22:44:35 GMT"
+    },
+    {
       "title": "Two polar bears killed in Iceland after rare sighting in country",
       "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 21 Dec 2026 18:58:37 GMT"
-    },
-    {
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 13:26:08 GMT"
     },
     {
       "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
@@ -37,26 +37,36 @@
       "published": "Mon, 21 Dec 2026 16:47:35 GMT"
     },
     {
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 23:02:47 GMT"
+    },
+    {
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 14:53:39 GMT"
+      "published": "Mon, 21 Dec 2026 22:46:57 GMT"
     },
     {
       "title": "European investigators to help Serbia establish cause of deadly explosion",
       "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 21 Dec 2026 13:08:30 GMT"
-    },
-    {
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 09:41:29 GMT"
     }
   ],
   "finance": [
     {
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 15:54:41 GMT"
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 01:35:15 GMT"
+    },
+    {
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 02:55:57 GMT"
+    },
+    {
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 00:01:13 GMT"
     },
     {
       "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
@@ -71,17 +81,17 @@
     {
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 14:53:39 GMT"
-    },
-    {
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 20:05:13 GMT"
+      "published": "Mon, 21 Dec 2026 22:46:57 GMT"
     },
     {
       "title": "We're optimistic about the new Spanish government",
       "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 21 Dec 2026 00:27:51 GMT"
+    },
+    {
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 20:05:13 GMT"
     },
     {
       "title": "South East Water shareholders exploring possible sale",
@@ -92,16 +102,6 @@
       "title": "Controversial park homes fee could be scrapped",
       "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 21 Dec 2026 05:59:06 GMT"
-    },
-    {
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 00:40:33 GMT"
-    },
-    {
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 09:37:08 GMT"
     }
   ],
   "markets": []
