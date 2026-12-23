@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-23T19:28:03.288782+00:00",
+  "updated": "2026-12-23T23:57:34.252859+00:00",
   "world": [
     {
       "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 23 Dec 2026 18:43:15 GMT"
+    },
+    {
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 23:35:36 GMT"
     },
     {
       "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
@@ -45,14 +50,14 @@
       "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 23 Dec 2026 10:54:54 GMT"
-    },
-    {
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 10:18:51 GMT"
     }
   ],
   "finance": [
+    {
+      "title": "US-China trade truce extended by six months, Bessent says",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 23:38:51 GMT"
+    },
     {
       "title": "Pet owners given more information on vet costs as reforms kick in",
       "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
@@ -97,11 +102,6 @@
       "title": "Roblox sued for 'empty promises' over child safety",
       "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 11:56:42 GMT"
-    },
-    {
-      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-      "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 00:01:13 GMT"
     }
   ],
   "markets": []
