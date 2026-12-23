@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-22T23:40:20.669778+00:00",
+  "updated": "2026-12-23T04:57:28.262044+00:00",
   "world": [
     {
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 21:08:21 GMT"
+      "published": "Wed, 23 Dec 2026 01:08:35 GMT"
     },
     {
       "title": "SpaceX makes historic double catch of Starship rocket",
@@ -54,6 +54,11 @@
   ],
   "finance": [
     {
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 03:03:02 GMT"
+    },
+    {
       "title": "Festive 1p supermarket veg sale causes farmer fury",
       "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 15:02:11 GMT"
@@ -84,6 +89,11 @@
       "published": "Tue, 22 Dec 2026 07:28:17 GMT"
     },
     {
+      "title": "Why TV prices are beating inflation",
+      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 00:01:37 GMT"
+    },
+    {
       "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
       "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 10:12:07 GMT"
@@ -92,16 +102,6 @@
       "title": "US passes bill to ban prediction market bets on death and war",
       "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 02:55:57 GMT"
-    },
-    {
-      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-      "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 03:30:59 GMT"
-    },
-    {
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 20:46:23 GMT"
     }
   ],
   "markets": []
