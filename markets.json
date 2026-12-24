@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-24T17:03:49.777253+00:00",
+  "updated": "2026-12-24T22:06:49.134637+00:00",
   "indices": {
     "sp500": {
-      "value": 7434.32,
+      "value": 7430.93,
       "previousClose": 7196.6,
-      "change": 237.71999999999935,
-      "changePercent": 3.3032265236361527
+      "change": 234.32999999999993,
+      "changePercent": 3.2561209460022775
     },
     "nasdaq": {
-      "value": 25238.148,
+      "value": 25187.15,
       "previousClose": 24420.18,
-      "change": 817.9680000000008,
-      "changePercent": 3.349557619968406
+      "change": 766.9700000000012,
+      "changePercent": 3.1407221404592476
     },
     "dow": {
-      "value": 50533.43,
+      "value": 50539.15,
       "previousClose": 48973.79,
-      "change": 1559.6399999999994,
-      "changePercent": 3.1846422341419753
+      "change": 1565.3600000000006,
+      "changePercent": 3.196321950986437
     },
     "russell2000": {
-      "value": 2705.1062,
+      "value": 2701.3967,
       "previousClose": 2667.86,
-      "change": 37.246200000000044,
-      "changePercent": 1.3961077417855525
+      "change": 33.536699999999655,
+      "changePercent": 1.2570637139879774
     }
   },
   "rates": {
@@ -36,24 +36,24 @@
   },
   "commodities": {
     "oil": {
-      "value": 80.83,
+      "value": 80.93,
       "previousClose": 81.94,
-      "change": -1.1099999999999994,
-      "changePercent": -1.3546497437149128
+      "change": -1.009999999999991,
+      "changePercent": -1.2326092262631083
     },
     "gold": {
-      "value": 3645.3,
+      "value": 3646.7,
       "previousClose": 3635.9,
-      "change": 9.400000000000091,
-      "changePercent": 0.25853296295277894
+      "change": 10.799999999999727,
+      "changePercent": 0.29703787232871437
     }
   },
   "volatility": {
     "vix": {
-      "value": 14.98,
+      "value": 14.82,
       "previousClose": 17.39,
-      "change": -2.41,
-      "changePercent": -13.858539390454283
+      "change": -2.5700000000000003,
+      "changePercent": -14.778608395629671
     }
   }
 }
