@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-28T07:45:49.709327+00:00",
+  "updated": "2026-12-28T18:37:58.959330+00:00",
   "world": [
+    {
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 10:58:53 GMT"
+    },
     {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 07:07:03 GMT"
+      "published": "Mon, 28 Dec 2026 08:29:23 GMT"
     },
     {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -32,6 +37,11 @@
       "published": "Sun, 27 Dec 2026 17:51:10 GMT"
     },
     {
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 07:15:27 GMT"
+    },
+    {
       "title": "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
       "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 13:34:38 GMT"
@@ -40,28 +50,18 @@
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 22:37:54 GMT"
-    },
-    {
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 08:33:11 GMT"
-    },
-    {
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 16:09:39 GMT"
     }
   ],
   "finance": [
     {
-      "title": "You don't need a receipt - your rights to return Christmas presents",
+      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
       "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 00:45:30 GMT"
+      "published": "Mon, 28 Dec 2026 09:25:52 GMT"
     },
     {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 07:07:03 GMT"
+      "published": "Mon, 28 Dec 2026 08:29:23 GMT"
     },
     {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
